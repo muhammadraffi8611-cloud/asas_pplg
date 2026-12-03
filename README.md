@@ -29,7 +29,7 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 ![](cek-profil.png)
 
 ## USE CASE DIAGRAM
-![](use-case.png)
+![](use-case-diagram.png)
 
 ## Output
 ![](output-py.png)
